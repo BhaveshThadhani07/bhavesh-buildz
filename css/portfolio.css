@@ -166,8 +166,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .video-viewport{display:block;width:100%;max-width:none;overflow:hidden;border:0;border-radius:0;background:none;box-shadow:none}
 .video-track{display:block;width:100%;max-width:none;animation:video-float 30s linear -15s infinite}
 .video-viewport:hover .video-track{animation-play-state:paused}
-#videos{position:relative;left:auto;width:100vw;max-width:none;margin-left:calc(50% - 50vw);padding:0}
-#videos>h2{padding:0 clamp(20px,4vw,64px)}
+#videos{position:static;width:auto;max-width:none;margin-left:0;padding:0}
 .video-tile{display:block;width:100%;max-width:none;min-width:0;padding:0}
 .video-frame{display:grid;width:100%;height:clamp(220px,52vw,640px);max-height:72vh;place-items:center;overflow:hidden;border:0;border-radius:0;background:none;box-shadow:none;color:var(--muted)}
 .video-frame .play{display:grid;place-items:center;border:0;border-radius:0;background:none;box-shadow:none;color:var(--muted);font-size:24px}
